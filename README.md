@@ -1,2 +1,1 @@
-# file-crud-relation-app
-File CRUD Relation App
+# File CRUD Relation [Project 8 (FS Mono)]
